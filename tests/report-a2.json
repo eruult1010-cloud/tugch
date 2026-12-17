@@ -1,0 +1,363 @@
+{
+  "base": "http://localhost:4173",
+  "offline": "/home/claude/a2/tugch-stage-a2/dist-single/index.html",
+  "ranAt": "2026-12-12T06:31:42.508Z",
+  "pass": 59,
+  "fail": 0,
+  "results": [
+    {
+      "area": "desktop",
+      "name": "Зураг дутуу үед тэмдэглэгээтэй placeholder (aria-label + харагдах шошго), эвдэрсэн зураг 0",
+      "status": "PASS",
+      "detail": "{\"count\":2,\"labelled\":2,\"visibleTag\":true,\"broken\":0}"
+    },
+    {
+      "area": "desktop",
+      "name": "ТУГЧ-ийн зургууд локал WebP-ээр ачаалагдана, эвдэрсэн 0",
+      "status": "PASS",
+      "detail": "18 зураг, 0 эвдэрсэн"
+    },
+    {
+      "area": "desktop",
+      "name": "Зураг бүр alt тексттэй",
+      "status": "PASS",
+      "detail": "0 alt-гүй"
+    },
+    {
+      "area": "desktop",
+      "name": "Каталогийн зураг 1:1 харьцаатай, эхний дэлгэцээс доош lazy loading",
+      "status": "PASS",
+      "detail": "18 дөрвөлжин, 10 lazy"
+    },
+    {
+      "area": "desktop",
+      "name": "Үлдэгдэлгүй хэмжээ (Бордо 39) идэвхгүй",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Идэвхгүй хэмжээг дарахад сонгогдохгүй",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Хэмжээ сонгоогүй бол хүсэлт илгээхгүй, сануулна",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Хар өнгийн 40 хэмжээ идэвхгүй",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Хүсэлтийн цонх нээгдэнэ (зохиомол холбоо барих түгжээтэй)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Батлахаас өмнө “Хүсэлт хүлээн авлаа, үлдэгдлийг шалгаад баталгаажуулна” харагдана",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Хүсэлт хадгалагдсан: төлөв “new”, төлбөр 0, зөвхөн зохиомол хэрэглэгч, нөөцлөөгүй",
+      "status": "PASS",
+      "detail": "TG-261212-049"
+    },
+    {
+      "area": "desktop",
+      "name": "Админ 3 салбарын жишээ үлдэгдлийг (хэмжээ × салбар) харна, тоо өгөгдөлтэй таарна",
+      "status": "PASS",
+      "detail": "Хэмжээ 36, Салбар 1: 2 ширхэг | Хэмжээ 36, Салбар 2: 1 ширхэг | Хэмжээ 36, Салбар 3: 0 ширхэг"
+    },
+    {
+      "area": "desktop",
+      "name": "Гараар батлахад Салбар 1-д 1 ширхэг нөөцлөгдөнө",
+      "status": "PASS",
+      "detail": "{\"onHand\":2,\"reserved\":1}"
+    },
+    {
+      "area": "desktop",
+      "name": "Хэрэглэгчийн хуудас “Захиалга баталгаажлаа” болж шинэчлэгдэнэ",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Хүссэн салбарт (Салбар 1) 37 байхгүй тул “Санал илгээх” горим идэвхжинэ",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Санал илгээхэд төлөв “proposed”, нөөц хийгдэхгүй",
+      "status": "PASS",
+      "detail": "{\"itemIndex\":0,\"fromSize\":37,\"fromBranchId\":\"b1\",\"size\":38,\"branchId\":\"b1\",\"reason\":\"Сонгосон хэмжээ тавиур дээр олдсонгүй\",\"at\":\"2026-12-12T06:30:33.422Z\",\"by\":\"Сарантуяа (админ)\"}"
+    },
+    {
+      "area": "desktop",
+      "name": "Хэрэглэгч саналыг харна (хүссэн 37 → санал 38)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Зөвшөөрөхөд хэмжээ 38 болж, Салбар 1-д нөөцлөгдөн баталгаажна",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "desktop",
+      "name": "Reset: жишээ өгөгдөл сэргэнэ (8 загвар, 8 жишээ захиалга, 36/Салбар 1 = 2, миний хүсэлт 0)",
+      "status": "PASS",
+      "detail": "8 загвар, 8 захиалга"
+    },
+    {
+      "area": "desktop",
+      "name": "Console алдаагүй",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Зураг дутуу үед тэмдэглэгээтэй placeholder (aria-label + харагдах шошго), эвдэрсэн зураг 0",
+      "status": "PASS",
+      "detail": "{\"count\":2,\"labelled\":2,\"visibleTag\":true,\"broken\":0}"
+    },
+    {
+      "area": "mobile",
+      "name": "ТУГЧ-ийн зургууд локал WebP-ээр ачаалагдана, эвдэрсэн 0",
+      "status": "PASS",
+      "detail": "18 зураг, 0 эвдэрсэн"
+    },
+    {
+      "area": "mobile",
+      "name": "Зураг бүр alt тексттэй",
+      "status": "PASS",
+      "detail": "0 alt-гүй"
+    },
+    {
+      "area": "mobile",
+      "name": "Каталогийн зураг 1:1 харьцаатай, эхний дэлгэцээс доош lazy loading",
+      "status": "PASS",
+      "detail": "18 дөрвөлжин, 10 lazy"
+    },
+    {
+      "area": "mobile",
+      "name": "Үлдэгдэлгүй хэмжээ (Бордо 39) идэвхгүй",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Идэвхгүй хэмжээг дарахад сонгогдохгүй",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Хэмжээ сонгоогүй бол хүсэлт илгээхгүй, сануулна",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Хар өнгийн 40 хэмжээ идэвхгүй",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Хэмжээний товч дарагдана (≥44px, халхлагдаагүй)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Хүсэлтийн товч дарагдана",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Хүсэлтийн цонх нээгдэнэ (зохиомол холбоо барих түгжээтэй)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Батлахаас өмнө “Хүсэлт хүлээн авлаа, үлдэгдлийг шалгаад баталгаажуулна” харагдана",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Хүсэлт хадгалагдсан: төлөв “new”, төлбөр 0, зөвхөн зохиомол хэрэглэгч, нөөцлөөгүй",
+      "status": "PASS",
+      "detail": "TG-261212-049"
+    },
+    {
+      "area": "mobile",
+      "name": "Админ 3 салбарын жишээ үлдэгдлийг (хэмжээ × салбар) харна, тоо өгөгдөлтэй таарна",
+      "status": "PASS",
+      "detail": "Хэмжээ 36, Салбар 1: 2 ширхэг | Хэмжээ 36, Салбар 2: 1 ширхэг | Хэмжээ 36, Салбар 3: 0 ширхэг"
+    },
+    {
+      "area": "mobile",
+      "name": "Батлах товч дарагдана",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Гараар батлахад Салбар 1-д 1 ширхэг нөөцлөгдөнө",
+      "status": "PASS",
+      "detail": "{\"onHand\":2,\"reserved\":1}"
+    },
+    {
+      "area": "mobile",
+      "name": "Хэрэглэгчийн хуудас “Захиалга баталгаажлаа” болж шинэчлэгдэнэ",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Хүссэн салбарт (Салбар 1) 37 байхгүй тул “Санал илгээх” горим идэвхжинэ",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Санал илгээхэд төлөв “proposed”, нөөц хийгдэхгүй",
+      "status": "PASS",
+      "detail": "{\"itemIndex\":0,\"fromSize\":37,\"fromBranchId\":\"b1\",\"size\":37,\"branchId\":\"b2\",\"reason\":\"Сонгосон хэмжээ тавиур дээр олдсонгүй\",\"at\":\"2026-12-12T06:31:06.534Z\",\"by\":\"Сарантуяа (админ)\"}"
+    },
+    {
+      "area": "mobile",
+      "name": "Санал: Салбар 2-оос авах",
+      "status": "PASS",
+      "detail": "{\"itemIndex\":0,\"fromSize\":37,\"fromBranchId\":\"b1\",\"size\":37,\"branchId\":\"b2\",\"reason\":\"Сонгосон хэмжээ тавиур дээр олдсонгүй\",\"at\":\"2026-12-12T06:31:06.534Z\",\"by\":\"Сарантуяа (админ)\"}"
+    },
+    {
+      "area": "mobile",
+      "name": "Утсаар татгалзсаныг бүртгэхэд хүсэлт цуцлагдана, нөөц өөрчлөгдөхгүй",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Хэрэглэгчийн хуудас “Хүсэлт цуцлагдсан”",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile",
+      "name": "Reset: жишээ өгөгдөл сэргэнэ (8 загвар, 8 жишээ захиалга, 36/Салбар 1 = 2, миний хүсэлт 0)",
+      "status": "PASS",
+      "detail": "8 загвар, 8 захиалга"
+    },
+    {
+      "area": "mobile",
+      "name": "Console алдаагүй",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile-360",
+      "name": "Hero гарчиг тасрахгүй (мөр бүрийн бичвэр clip хүрээн дотор)",
+      "status": "PASS",
+      "detail": "{\"clipped\":0,\"lines\":2,\"h1Right\":340,\"vw\":360,\"overflow\":0,\"text\":\"Алхам бүрдөөрийн өнгө төрх.\"}"
+    },
+    {
+      "area": "mobile-360",
+      "name": "Хэвтээ гүйлгээ (overflow) байхгүй",
+      "status": "PASS",
+      "detail": "0px"
+    },
+    {
+      "area": "mobile-360",
+      "name": "Hero товч дарагдана",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "mobile-390",
+      "name": "Hero гарчиг тасрахгүй (мөр бүрийн бичвэр clip хүрээн дотор)",
+      "status": "PASS",
+      "detail": "{\"clipped\":0,\"lines\":2,\"h1Right\":370,\"vw\":390,\"overflow\":0,\"text\":\"Алхам бүрдөөрийн өнгө төрх.\"}"
+    },
+    {
+      "area": "mobile-390",
+      "name": "Хэвтээ гүйлгээ (overflow) байхгүй",
+      "status": "PASS",
+      "detail": "0px"
+    },
+    {
+      "area": "mobile-390",
+      "name": "Hero товч дарагдана",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "reduced-motion",
+      "name": "Hero гарчиг хөдөлгөөнгүй шууд харагдана",
+      "status": "PASS",
+      "detail": "{\"clip\":0,\"moved\":0}"
+    },
+    {
+      "area": "reduced-motion",
+      "name": "Зургийн clip/zoom reveal хийгдэхгүй",
+      "status": "PASS",
+      "detail": "{\"clip\":0,\"moved\":0}"
+    },
+    {
+      "area": "reduced-motion",
+      "name": "Зарлалын мөр автоматаар эргэлдэхгүй",
+      "status": "PASS",
+      "detail": "17:00 хүртэл баталгаажвал өдөрт нь хүргэх боломжтой"
+    },
+    {
+      "area": "reduced-motion",
+      "name": "Гүйлгэхэд контент шууд харагдана (opacity 0 үлдэхгүй)",
+      "status": "PASS",
+      "detail": "0 hidden"
+    },
+    {
+      "area": "offline",
+      "name": "Offline файлд ТУГЧ-ийн зургууд шингэсэн (data: WebP), сүлжээгүй харагдана",
+      "status": "PASS",
+      "detail": "5 зураг"
+    },
+    {
+      "area": "offline",
+      "name": "Дангаар нээгдэх HTML сүлжээгүй (offline) ачаална, фонт суулгагдсан",
+      "status": "PASS",
+      "detail": "fonts true"
+    },
+    {
+      "area": "offline",
+      "name": "Offline файлд хүсэлт → админ батлах урсгал ажиллана",
+      "status": "PASS",
+      "detail": "TG-261212-049 → confirmed"
+    },
+    {
+      "area": "offline",
+      "name": "Гадаад сүлжээний хүсэлт 0 (hotlink, CDN байхгүй)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "offline",
+      "name": "Console алдаагүй",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

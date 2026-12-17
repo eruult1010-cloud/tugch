@@ -1,0 +1,263 @@
+{
+  "base": "http://localhost:4173",
+  "ranAt": "2026-12-11T09:32:27.440Z",
+  "passed": 51,
+  "total": 51,
+  "results": [
+    {
+      "name": "Homepage renders hero headline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Announcement bar shows configured message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Women collection lists products",
+      "ok": true,
+      "detail": "11 бараа"
+    },
+    {
+      "name": "Size filter (40) matches stock data",
+      "ok": true,
+      "detail": "10 shown / 10 expected"
+    },
+    {
+      "name": "Colour filter narrows results",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "Clear filters restores list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Sort by price ascending",
+      "ok": true,
+      "detail": "119000, 139000, 149000, 159000, 159000"
+    },
+    {
+      "name": "Live search shows results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Search submits to catalogue with query chip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Empty results state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Sold-out size disabled (black 40)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Add without size asks for size",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Branch availability shown for variant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Cart drawer opens after add",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Cart quantity edit + subtotal",
+      "ok": true,
+      "detail": "Нийт (хотын хүргэлттэй)293,000₮"
+    },
+    {
+      "name": "Cart survives refresh",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Checkout validates phone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Demo notice before submit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Success message 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Success message 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Success message 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Persistent order number created",
+      "ok": true,
+      "detail": "TG-261211-049"
+    },
+    {
+      "name": "Order stored with correct total",
+      "ok": true,
+      "detail": "293000"
+    },
+    {
+      "name": "Cart cleared after order",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "New order listed in admin",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Notification created",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Confirm reserves stock (reserved +2, on-hand unchanged)",
+      "ok": true,
+      "detail": "{\"k0\":{\"onHand\":10,\"reserved\":0},\"k1\":{\"onHand\":10,\"reserved\":2}}"
+    },
+    {
+      "name": "Customer tracking reflects confirmation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Ship deducts stock once (on-hand −2, reserved −2)",
+      "ok": true,
+      "detail": "{\"onHand\":8,\"reserved\":0}"
+    },
+    {
+      "name": "Complete does not deduct again",
+      "ok": true,
+      "detail": "{\"onHand\":8,\"reserved\":0}"
+    },
+    {
+      "name": "Price change visible on storefront",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Hidden product unavailable on storefront",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Hidden product removed from catalogue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Product created with uploaded image + stock",
+      "ok": true,
+      "detail": "p_mxisd984jwrzo"
+    },
+    {
+      "name": "New product appears in storefront immediately",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Receive stock (+3)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Transfer moves 2 units between branches",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Cannot count below reserved (no negative/over-promise)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Movement ledger records operations",
+      "ok": true,
+      "detail": "48 entries"
+    },
+    {
+      "name": "Store sale deducts branch stock",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Cancel releases reservation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator cannot edit price/publish",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator settings locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Moderator cannot open reports",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Delivery fee setting reflected on storefront",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Back button returns to previous view",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Demo reset restores seed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No horizontal overflow at 360–1920px (18 views each)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile PDP touch targets ≥ 32px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reduced-motion: hero visible immediately",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No console errors during run",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

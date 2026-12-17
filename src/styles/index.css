@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { color-scheme: light; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    @apply bg-ivory text-ink font-sans text-base antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+  *, *::before, *::after { min-width: 0; }
+  ::selection { background: #E8DEC6; color: #171717; }
+  :focus-visible { outline: 2px solid #8A6E34; outline-offset: 3px; border-radius: 1px; }
+  button, [role='button'] { -webkit-user-select: none; user-select: none; }
+  input, select, textarea { font-size: 16px; }
+  h1, h2, h3, .display { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  img { -webkit-user-drag: none; }
+  input[type='number']::-webkit-outer-spin-button, input[type='number']::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  input[type='number'] { -moz-appearance: textfield; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-shell px-5 sm:px-8 lg:px-12; }
+  .display { @apply font-display font-normal tracking-tightest; font-variation-settings: 'wdth' 92; line-height: 1.02; }
+  .kicker { @apply text-2xs font-semibold uppercase tracking-label text-ink-mute; }
+  .num { font-variant-numeric: tabular-nums; }
+  .hairline { @apply border-line; }
+  .link-u { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .45s cubic-bezier(.22,1,.36,1); }
+  .link-u:hover, .link-u:focus-visible { background-size: 100% 1px; }
+  .link-u-on { background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat; transition: background-size .45s cubic-bezier(.22,1,.36,1); }
+  .link-u-on:hover { background-size: 0 1px; background-position: 100% 100%; }
+  .snap-row { @apply flex overflow-x-auto overscroll-x-contain; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .snap-row::-webkit-scrollbar { display: none; }
+  .snap-row > * { scroll-snap-align: start; }
+  .skeleton { background: linear-gradient(90deg, #EFEBE2 0, #F7F5F0 40%, #EFEBE2 80%); background-size: 800px 100%; @apply animate-shimmer; }
+  .field { @apply block w-full h-12 rounded-xs border border-line-strong bg-white px-3.5 text-md text-ink placeholder:text-ink-faint transition-colors duration-200 hover:border-ink-faint focus:border-ink focus:outline-none; }
+  .field-sm { @apply h-10 text-sm; font-size: 14px; }
+  .field-err { @apply border-err focus:border-err; }
+  .ledger { background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 43px, #E2DDD2 43px, #E2DDD2 44px); }
+  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: #CFC8B9 transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
+
+/* Placeholder captions hide in tiny thumbnails (cart rows, admin lists). */
+.ph { container-type: inline-size; }
+@container (max-width: 150px) { .ph-t { display: none; } }
+
+/* Horizontally scrollable tab/chip rows — no snapping, so their inset padding is kept. */
+.hscroll { display: flex; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.hscroll::-webkit-scrollbar { display: none; }
